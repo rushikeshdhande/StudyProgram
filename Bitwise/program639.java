@@ -1,51 +1,44 @@
-/* 
-  iPos1 = 2
-  iPos2 = 4
+/*
+    iPos1 = 2
+    iPos2 = 4
 
-  iNo =      0 1 1 0 
+    iNo =       0   1   1   0
 
-  iMask1 =   0 0 1 0
-  iMask2 =   1 0 0 0
+    iMask1 =    0  0   1   0
+    iMask2 =    1  0   0   0
 
-  iNo = iNo ^ iMask1;
-  0 1 1 0
-  0 0 1 0
-  -------
-  0 1 0 0   iNo
+    iNo = iNo ^ iMask1;
+    0   1   1   0
+    0   0   1   0  
+    -------------
+    0   1   0   0   iNo 
 
-  iNo = iNo ^ iMask2
-  0 1 0 0 
-  1 0 0 0 
-  -------
-  1 1 0 0  iNo 
-
-
-
-
-
-
+    iNo = iNo ^ iMask2
+    0   1   0   0
+    1   0   0   0
+    -------------
+    1   1   0   0   iNo
 */
-
 
 import java.util.Scanner;
 
-class program639 {
+class program639
+{
+    public static void main(String A[])
+    {
+        int iNo = 0, iMask1 = 0, iMask2 = 0;
 
-  public static void main(String[] args) 
-  {
-    int iNo = 0, iMask1 = 0, iMask2 = 0;
-    Scanner sobj = new Scanner(System.in);
-    
-    System.out.println("Enter the number : ");
-    iNo = sobj.nextInt();
+        Scanner sobj = new Scanner(System.in);
 
-    iMask1 = 0x00000002;
-    iMask2 = 0x00000008;
+        System.out.println("Enter number : ");
+        iNo = sobj.nextInt();
 
-    iNo = iNo ^ iMask1;
-    iNo = iNo ^ iMask2;
+        iMask1 = 0x00000002;
+        iMask2 = 0x00000008;
 
-    System.out.println("Updated no :" +iNo);
+        iNo = iNo ^ iMask1;
+        iNo = iNo ^ iMask2;
 
-  }
+        System.out.println("Updated number : "+iNo);
+    }
 }

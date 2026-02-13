@@ -1,28 +1,27 @@
 import java.util.Scanner;
 
-
-
-class program630 {
-
-  public static void main(String[] args) {
-
-    int iNo = 0, iMask = 0, iResult = 0;
-    Scanner sobj = new Scanner(System.in);
-    System.out.println("Enter a number: ");
-
-    iNo = sobj.nextInt();
-
-    iMask = 0x02000000;  
-
-    iResult = iNo & iMask;
-
-    if (iResult == iMask) 
+class program630
+{
+    public static void main(String A[])
     {
-      System.out.println("15th bit is ON");
-    } 
-    else 
-    {
-      System.out.println("15th bit is OFF");
+        int iNo = 0, iMask = 0, iResult = 0;
+
+        Scanner sobj = new Scanner(System.in);
+
+        System.out.println("Enter number : ");
+        iNo = sobj.nextInt();
+
+        iMask = 0x02000000;
+        
+        iResult = iNo & iMask;
+
+        if(iResult == iMask)
+        {
+            System.out.println("15th bit is ON");
+        }
+        else
+        {
+            System.out.println("15th bit is OFF");
+        }
     }
-  }
 }

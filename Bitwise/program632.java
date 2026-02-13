@@ -2,13 +2,14 @@ import java.util.Scanner;
 
 class program632
 {
+    public static void main(String A[])
+    {
+        int iNo = 1;
+        int iResult = 0;
 
-  public static void main(String[] args) 
-  {
+        iResult = iNo << 8;
 
-    int iNo = 0,   iResult = 0;
+        System.out.println(iResult);
 
-   
-    
-  }
+    }
 }

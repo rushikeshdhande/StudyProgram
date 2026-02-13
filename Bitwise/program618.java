@@ -1,9 +1,9 @@
 class program618
- {
-    public static void main(String[] args) 
+{
+    public static void main(String A[])
     {
-       int no = 10; 
+        int no = 10;
 
-       System.out.printf("%d \t%x \t%X \n",no,no,no);
+        System.out.printf("%d\t %x\t %X\n",no,no,no);
     }
 }

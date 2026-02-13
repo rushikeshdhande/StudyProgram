@@ -1,23 +1,26 @@
 import java.util.Scanner;
 
-class program624 {
+class program624
+{
+    public static void main(String A[])
+    {
+        Scanner sobj = new Scanner(System.in);
 
-  public static void main(String[] args) {
+        System.out.println("Enter number : ");
+        int iNo = sobj.nextInt();
 
-    Scanner sobj = new Scanner(System.in);
-    System.out.println("Enter a number: ");
+        int iMask = 4;
+        int iResult = 0;
 
-    int iNo = sobj.nextInt();
+        iResult = iNo & iMask;
 
-    int iMask = 4;
-    int iResult = 0;
-
-    iResult = iNo & iMask;
-
-    if (iResult == iMask) {
-      System.out.println("Third bit is ON");
-    } else {
-      System.out.println("Third bit is OFF");
+        if(iResult == iMask)
+        {
+            System.out.println("3rd bit is ON");
+        }
+        else
+        {
+            System.out.println("3rd bit is OFF");
+        }
     }
-  }
 }
