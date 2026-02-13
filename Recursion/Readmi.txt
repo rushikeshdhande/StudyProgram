@@ -1,0 +1,10 @@
+int DisplayDigit(int iNo)
+{
+    if (iNo != 0)
+    {
+     
+      cout<<iNo<<"\n";
+        DisplayDigit(iNo / 10);
+    }
+
+}
